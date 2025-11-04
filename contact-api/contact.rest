@@ -1,0 +1,12 @@
+### Root route (health check)
+GET http://localhost:3000/
+
+### Get all contacts
+GET http://localhost:3000/api/contacts
+
+### Get first 5 contacts (limit & skip example)
+GET http://localhost:3000/api/contacts?limit=5&skip=0
+
+### Get a contact by ID
+#  Replace <CONTACT_ID> below with a valid _id from your MongoDB collection
+GET http://localhost:3000/api/contacts/6909cbe60d4cb84ef6ebf70f
